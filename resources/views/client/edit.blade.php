@@ -1,0 +1,80 @@
+@extends('admin.dashboard')
+@section('content')
+
+<style>
+.edit-inline-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.edit-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.btn-update {
+    background: #2196F3;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-update:hover {
+    background: #0b7dda;
+}
+
+</style>
+
+
+
+<tbody>
+
+    <!-- HIDDEN EDIT ROW -->
+    <tr id="edit-row-{{ $client->id }}" style="display: none;">
+        <td colspan="6">
+            <form action="{{ url('/client/'.$client->id) }}" method="POST" class="edit-inline-form">
+                @csrf
+                @method('PUT')
+
+                <div class="edit-inline-container">
+
+                  
+
+                   <div class="mb-3">
+    <label class="form-label">Existing Image</label><br>
+
+    @if($client->image)
+        <img src="{{ asset('uploads/client/' . $client->image) }}" 
+             width="120" 
+             class="img-thumbnail mb-2">
+    @else
+        <p>No image available</p>
+    @endif
+</div>
+
+<div class="mb-3">
+    <label class="form-label">Change Image</label>
+    <input type="file" name="image" class="form-control">
+</div>
+
+
+                    <button type="submit" class="btn-update">Update</button>
+                </div>
+            </form>
+        </td>
+    </tr>
+
+</tbody>
+<script>
+function toggleEdit(id) {
+    let row = document.getElementById('edit-row-' + id);
+    row.style.display = (row.style.display === 'none') ? '' : 'none';
+}
+</script>
+
+@endsection

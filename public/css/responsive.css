@@ -1,0 +1,143 @@
+@media screen and (max-width:1300px) {
+    .service_wrapper .grid_row{
+        grid-template-columns: 1fr 1fr;
+        row-gap: 30px;
+    }
+    .service_wrapper .service_name br{
+        display: none;
+    }
+    .service_wrapper .service_name{
+        height: auto;
+    }
+    .testimonial_wrapper .para{
+        height: 230px;
+    }
+    .clients_section .swiper-button-prev{
+        left: 89%;
+    }
+    footer .footer_logo{
+        width: 180px;
+    }
+}
+
+
+
+
+
+
+@media screen and (max-width:1024px) {
+    .wrapper .logo {
+        width: 150px;
+    }
+    .main-btn,
+    .border-btn{
+        padding: 2px 5px;
+        font-size: 12px;
+    }
+    .nav-links li a{
+        padding: 9px 6px;
+    }
+    
+    .main_wrapper h1{
+        font-size: 42px;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .header_top .email-phone{
+        display: none;
+    }
+    header .main-btn, header .border-btn{
+        display: none;
+    }
+    .nav-links li a{
+        padding: 6px;
+    }
+
+    .main_wrapper h1{
+        font-size: 32px;
+    }
+    .main_wrapper{
+        height: 70vh;
+    }
+    .about_wrapper .right h2{
+        font-size: 28px;
+    }
+    .about_wrapper .right p{
+        line-height: 1.6;
+    }
+    .testimonial_wrapper .para{
+        height: auto;
+    }
+    .clients_section .swiper-button-prev{
+        left: 85%;
+    }
+    footer .footer_link_details .container{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about_page h1{
+        font-size: 28px;
+    }
+    .contact_page .card_text h2{
+        font-size: 32px;
+    }
+    .contact_page .card{
+        gap: 20px;
+        padding: 25px;
+    }
+    .blog_detail_page .blog_name{
+        font-size: 32px;
+    }
+    .service_details_wrapper h1{
+        font-size: 32px;
+    }
+    .service_more_content .card{
+        height: auto;
+    }
+}
+
+
+@media screen and (max-width:600px) {
+    
+
+    /* .header_top .email-phone,
+    .header_top .social_icons,
+    .header_top .top_menu {
+        display: none;
+    } */
+
+   
+
+    .main_wrapper{
+        height: auto;
+        padding: 50px 0;
+        text-align: center;
+    }
+    .about_wrapper .grid_column{
+        grid-template-columns: 1fr;
+    }
+    .about_wrapper .left{
+        order: 2;
+    }
+    .about_wrapper .right{
+        order: 1;
+    }
+    .service_wrapper .grid_row{
+        grid-template-columns: 1fr;
+    }
+    .clients_section .swiper-button-prev{
+        left: 74%;
+    }
+    footer .footer_link_details .container{
+        grid-template-columns: 1fr;
+    }
+    footer .copy_right p{
+        text-align: center;
+    }
+
+
+    .contact_page .card{
+        grid-template-columns: 1fr;
+    }
+}
